@@ -1,0 +1,52 @@
+## primitive datatypes
+
+string: "hi"  we can use the sigle qoute, double qoute, thrible qoute or without qoute
+number: 10
+flaot : 10.5
+boolean : true  alternate values [flase], [on, off], [yes, no]
+is_nullable : null  alternate values [~]
+
+
+## mapping
+
+# we can use the both ways
+dict:
+  key1: "value1"
+  key2: value2
+
+dict2 : {
+  key1: "value1",
+  key2: "value2"
+}
+
+## nested mapping
+
+nested_dict:
+  key1:
+    sub_key1 : "sub value 1"
+    sub_key2 : "sub value 2"
+  
+  key2:
+    sub_key1: "sub value 1"
+    sub_key2: "sub value 2"
+
+## list
+
+# we can use the both ways
+list: [1,2,3]
+list2 :
+  - 1
+  - 2
+  - 3
+  
+## nested list
+
+nested_list:
+  - list1:
+    - "element 1"
+    - "element 2"
+  
+  - list2:
+    - "element 1"
+    - "element 2"
+  

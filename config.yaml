@@ -1,0 +1,78 @@
+# This is a comment
+
+string: "hi" 
+number: 10
+flaot : 10.5
+boolean : true
+is_nullable : null
+
+list: 
+ - "one"
+ - "two"
+
+nested_list:
+  - list1:
+    - "element 1"
+    - "element 2"
+
+  - list2: ["element 1", "element 2"]
+  
+info:
+  version : "1.0.0"
+  "database_type": "postgres"
+  connection_limit: 1000
+  allwed_host:
+  - www.google.com
+  - www.amazon.com
+  vaiables: {
+    username: "jhon_doe",
+    email: "jhon@gmail.com"
+  }
+
+routes:
+  - path: "/"
+    methods:
+    - "Get"
+    - "Post" 
+  
+  - path: "/admin"
+    methods: ["Get", "Post", "delete"] 
+  
+feature1:
+  This is 
+  going to
+  be a single line
+
+feature1_alterante: This is also
+  going to
+  be a single line
+
+feature2: | 
+  This is 
+  the multi-line
+  string
+
+## it will remove the one \n char from each line
+## if the single line has two \n\n then it remove one \n it keep another \n
+feature3 : >
+  "'>' symbol
+  is used for
+  folding
+
+  string's"
+
+
+## anchors and alias
+item: &item_anc [1,2,3]
+item2 : *item_anc
+
+person: &per_anc
+  name: "jhon"
+  age: 35
+  country: "india"
+
+person2 :
+  <<: *per_anc # << user for the key mergeing
+  country: "USA"
+  occupation: "Developer"
+
